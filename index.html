@@ -424,6 +424,68 @@ body::after{content:"";position:fixed;inset:-12%;z-index:-1;pointer-events:none;
 .color-pictogram{filter:drop-shadow(0 2px 3px rgba(0,0,0,.35)) saturate(1.18)}
 @media(max-width:760px){.app-on .hero .sky-map{min-height:154px;padding-top:34px}.app-on .sky-map .planet-link i{width:62px;height:62px}}
 @media(prefers-reduced-motion:reduce){body::before,body::after{animation:none!important}}
+
+/* V17: coherent layout system, clearer hierarchy and mobile rhythm. */
+.app-on .wrap{box-sizing:border-box}
+.app-on .hero{border-radius:24px}
+.app-on .region{border-radius:22px;margin-bottom:18px}
+.app-on .app-section-title{align-items:center;margin:24px 2px 12px}
+.app-on .app-section-title h2{letter-spacing:.01em}
+.app-on .app-section-title>span{padding:5px 9px;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(10,22,42,.55);line-height:1.25}
+.app-on .launch-grid,.app-on .feature-grid{gap:12px}
+.app-on .launch-tile,.feature-card{border-radius:18px}
+.app-on .feature-caption{padding:11px 12px 13px}
+.app-on .portrait,.app-on .journey{gap:12px}
+.app-on .portrait article,.app-on .journey article{border-radius:17px}
+.app-on .grid{gap:16px}
+.app-on .card{border-radius:20px}
+.app-on .card .card-inner{padding:19px}
+.app-on p{line-height:1.68}
+@media(min-width:761px){
+ .app-on .wrap{width:min(1180px,calc(100% - 233px));margin-right:auto}
+ .app-on .hero{grid-template-columns:1.04fr .96fr;gap:30px;padding:34px}
+ .app-on .region{padding:30px}
+ .app-on .launch-tile{min-height:132px;padding:17px}
+}
+@media(max-width:760px){
+ .app-on .wrap{padding:74px 14px calc(112px + env(safe-area-inset-bottom,0px))}
+ .app-on .hero{gap:16px;padding:19px 16px 16px;border-radius:22px}
+ .app-on .hero h1{font-size:2.14rem;line-height:1.14;margin:.45rem 0 .7rem}
+ .app-on .hero h1 em{font-size:1.52rem;line-height:1.25;margin-top:.18rem}
+ .app-on .hero .intro{font-size:.96rem;line-height:1.66;margin:0}
+ .app-on .hero .actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:15px}
+ .app-on .hero .actions .btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 8px;text-align:center}
+ .app-on .hero .sky-map{min-height:168px;padding:38px 7px 14px;border-radius:18px}
+ .app-on .app-home-extra{padding-top:4px}
+ .app-on .app-section-title{margin:23px 1px 11px}
+ .app-on .app-section-title h2{font-size:1.27rem}
+ .app-on .app-section-title>span{font-size:.72rem}
+ .app-on .launch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .app-on .launch-tile{min-height:118px;padding:13px;gap:5px}
+ .app-on .launch-tile .tile-icon{width:38px;height:38px;border-radius:12px}
+ .app-on .launch-tile strong{font-size:.98rem;line-height:1.3}
+ .app-on .launch-tile small{font-size:.8rem;line-height:1.45}
+ .app-on .feature-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+ .feature-card .project-cover{min-height:76px;aspect-ratio:4/3;padding:7px}
+ .app-on .feature-caption{padding:9px 9px 11px}
+ .app-on .feature-caption strong{font-size:.9rem;line-height:1.3}
+ .app-on .feature-caption span{font-size:.74rem;line-height:1.4}
+ .app-on .region{padding:19px 14px;margin-bottom:16px;border-radius:20px;scroll-margin-top:76px}
+ .app-on .region h2{font-size:1.42rem;line-height:1.25;margin:.35rem 0 .75rem}
+ .app-on .portrait,.app-on .journey{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .app-on .portrait article,.app-on .journey article{padding:13px;border-radius:16px}
+ .app-on .portrait h3,.app-on .journey h3{font-size:.98rem;line-height:1.35}
+ .app-on .portrait p,.app-on .journey p{font-size:.84rem;line-height:1.55}
+ .app-on .grid{gap:14px}
+ .app-on .card .card-inner{padding:16px}
+ .app-on .app-dock{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));border-radius:20px;padding:5px}
+ .app-on .app-dock a{min-height:56px;border-radius:15px}
+}
+@media(max-width:380px){
+ .app-on .hero .actions{grid-template-columns:1fr}
+ .app-on .feature-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+ .app-on .portrait,.app-on .journey{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
