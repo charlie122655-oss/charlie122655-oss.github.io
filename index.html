@@ -233,7 +233,7 @@ body::before{background:radial-gradient(ellipse at 90% 0%,#132c48 0,transparent 
 .project-cover .cover-text b{display:block;font-size:clamp(1.12rem,2.2vw,1.5rem);font-weight:850;margin:.38rem 0 .48rem;line-height:1.22;color:#102e4b}
 .project-cover .cover-text span{font-size:.72rem;background:#ffffffb5;border:1px solid #ffffffb5;border-radius:4px;padding:.2rem .4rem;display:inline-block;color:#203a57}
 .cover-illustration{width:42%;height:auto;max-height:170px;flex-shrink:0}
-.cover-001{--cover:#cdeeff}.cover-002{--cover:#dedbff}.cover-003{--cover:#ffebc8}.cover-stock{--cover:#ccefe4}.cover-audit{--cover:#e5edf7}
+.cover-001{--cover:#82D6FF}.cover-002{--cover:#BFA7FF}.cover-003{--cover:#FFD079}.cover-stock{--cover:#ccefe4}.cover-audit{--cover:#e5edf7}
 .cover-actual{width:47%;height:100%;object-fit:contain;align-self:center;border-radius:8px;background:#d6d5ef}
 .feature-feed{margin-top:27px}
 .feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -290,22 +290,26 @@ body::before{background:radial-gradient(ellipse at 90% 0%,#132c48 0,transparent 
 .app-on .app-dock .ico{width:31px;height:31px;min-width:31px;border-radius:8px;background:#23303f;display:grid;place-items:center}.app-on .app-dock a[aria-current="page"] .ico{background:#38506a}.app-on .app-dock .color-pictogram{display:block;width:23px;height:23px;flex:none}.app-on .tile-icon{background:#253447!important}.app-on .tile-icon .color-pictogram{display:block;width:27px;height:27px}.app-on .interest-icon{background:#23303f;display:grid;place-items:center;width:40px;height:40px}.app-on .interest-icon .color-pictogram{display:block;width:26px;height:26px}@media(max-width:760px){.app-on .app-dock .ico{width:29px;height:29px;min-width:29px}.app-on .app-dock .color-pictogram{width:23px;height:23px}.app-on .launch-tile .tile-icon .color-pictogram{width:23px;height:23px}}
 
 /* Full-color topic surfaces; keep text readable on a charcoal app shell. */
-.app-on .launch-tile,.app-on .card,.app-on .portrait article,.app-on .journey article,.feature-card,.app-on .flow li{--topic:#224665;--topic-border:#5688A8;background:var(--topic);border-color:var(--topic-border)}
-.app-on .launch-tile:nth-child(1),.app-on .portrait article:nth-child(1){--topic:#57334E;--topic-border:#A57090}
-.app-on .launch-tile:nth-child(2),.app-on .portrait article:nth-child(2),.app-on #work002,.feature-card:nth-child(2){--topic:#493963;--topic-border:#8A7BB5}
-.app-on .launch-tile:nth-child(3),.app-on .portrait article:nth-child(3),.app-on #workstock{--topic:#20594F;--topic-border:#5C9C88}
-.app-on .launch-tile:nth-child(4),.app-on .portrait article:nth-child(5),.app-on #work003,.feature-card:nth-child(3){--topic:#634829;--topic-border:#B99564}
-.app-on .portrait article:nth-child(4),.app-on #work001,.feature-card:nth-child(1),.app-on .journey article:nth-child(1){--topic:#235475;--topic-border:#65A8CB}
-.app-on .portrait article:nth-child(6),.app-on #workaudit,.app-on .journey article:nth-child(3){--topic:#354D68;--topic-border:#7C9DBD}
-.app-on .flow li:nth-child(2),.app-on .journey article:nth-child(2){--topic:#493963;--topic-border:#8A7BB5}.app-on .flow li:nth-child(3){--topic:#20594F;--topic-border:#5C9C88}.app-on .flow li:nth-child(4){--topic:#634829;--topic-border:#B99564}
+.app-on .launch-tile,.app-on .card,.app-on .portrait article,.app-on .journey article,.feature-card,.app-on .flow li{--topic:#2365A0;--topic-border:#5688A8;background:var(--topic);border-color:var(--topic-border)}
+.app-on .launch-tile:nth-child(1),.app-on .portrait article:nth-child(1){--topic:#A82C70;--topic-border:#A57090}
+.app-on .launch-tile:nth-child(2),.app-on .portrait article:nth-child(2),.app-on #work002,.feature-card:nth-child(2){--topic:#6335B9;--topic-border:#8A7BB5}
+.app-on .launch-tile:nth-child(3),.app-on .portrait article:nth-child(3),.app-on #workstock{--topic:#07755D;--topic-border:#5C9C88}
+.app-on .launch-tile:nth-child(4),.app-on .portrait article:nth-child(5),.app-on #work003,.feature-card:nth-child(3){--topic:#9B550A;--topic-border:#B99564}
+.app-on .portrait article:nth-child(4),.app-on #work001,.feature-card:nth-child(1),.app-on .journey article:nth-child(1){--topic:#1367AE;--topic-border:#65A8CB}
+.app-on .portrait article:nth-child(6),.app-on #workaudit,.app-on .journey article:nth-child(3){--topic:#325F95;--topic-border:#7C9DBD}
+.app-on .flow li:nth-child(2),.app-on .journey article:nth-child(2){--topic:#6335B9;--topic-border:#8A7BB5}.app-on .flow li:nth-child(3){--topic:#07755D;--topic-border:#5C9C88}.app-on .flow li:nth-child(4){--topic:#9B550A;--topic-border:#B99564}
 .app-on .launch-tile:hover,.app-on .card:hover,.app-on .portrait article:hover,.app-on .journey article:hover,.feature-card:hover{background:var(--topic);border-color:#dce9f5;filter:brightness(1.08)}
 .app-on .launch-tile small,.app-on .portrait article p,.app-on .journey article p,.app-on .card ul,.feature-caption span{color:#F3F6FB}.app-on .launch-tile strong,.app-on .portrait article h3,.app-on .journey article h3,.app-on .card h3,.feature-caption strong{color:#FFF}
-.app-on .region#about{background:#282439}.app-on .region#journey{background:#1D3145}.app-on .region#projects{background:#202F42}.app-on .region#lab{background:#183D36}.app-on .region#process{background:#302B43}.app-on .lab{background:#235347;border-color:#558978}.app-on .vision{background:#373456;border-color:#8A7BB5}
+.app-on .region#about{background:#38264F}.app-on .region#journey{background:#183F65}.app-on .region#projects{background:#1B3D67}.app-on .region#lab{background:#105649}.app-on .region#process{background:#45336C}.app-on .lab{background:#08624F;border-color:#558978}.app-on .vision{background:#4C3480;border-color:#8A7BB5}
 
 /* V12: borderless color surfaces; retain keyboard focus and chart/illustration details. */
 .app-on header,.app-on .app-dock,.app-on .app-dock .dock-foot,.app-on .hero,.app-on .sky-map,.app-on .region,.app-on .launch-tile,.app-on .feature-card,.app-on .card,.app-on .portrait article,.app-on .journey article,.app-on .vision,.app-on .lab,.app-on .rows li,.app-on .flow li,.app-on .btn,.app-on .tag,.app-on .planet-link i,.app-on .planet-link span,.app-on .app-section-title,.app-on select,.app-on footer,.app-on .project-cover::after,.app-on .cover-text em,.app-on .cover-text small{border-color:transparent!important}
 .app-on .sky-map,.app-on .hero,.app-on .region,.app-on .launch-tile,.app-on .feature-card,.app-on .card,.app-on .portrait article,.app-on .journey article,.app-on .vision,.app-on .lab,.app-on .flow li{box-shadow:none!important}
 .app-on .app-dock a:focus-visible,.app-on .launch-tile:focus-visible,.app-on .feature-card:focus-visible,.app-on .btn:focus-visible,.app-on select:focus-visible{outline:3px solid #ffe098;outline-offset:3px}
+
+/* V13: vivid theme surfaces, independently distinguished from the dark shell */
+.app-on .launch-tile:hover,.app-on .card:hover,.app-on .portrait article:hover,.app-on .journey article:hover,.feature-card:hover{filter:brightness(1.04)}
+.app-on .launch-tile strong,.feature-caption strong,.app-on .portrait article h3,.app-on .card h3{color:#fff}.app-on .launch-tile small,.feature-caption span,.app-on .portrait article p,.app-on .card ul{color:#F3F6FB}
 </style>
 </head>
 <body>
@@ -367,6 +371,7 @@ body::before{background:radial-gradient(ellipse at 90% 0%,#132c48 0,transparent 
 (()=>{const sections={home:['top','home-extra'],profile:['about','journey'],projects:['projects'],lab:['lab'],process:['process']};const labels={home:'星沐首頁',profile:'個人簡介',projects:'成果作品集',lab:'互動示範',process:'AI 協作'};const map={top:'home',main:'home',about:'profile',journey:'profile',projects:'projects',work001:'projects',work002:'projects',work003:'projects',workstock:'projects',workaudit:'projects',lab:'lab',process:'process'};const links=[...document.querySelectorAll('.app-dock a')];function show(){let id=location.hash.slice(1)||'top';let page=map[id]||'home';for(const [key,ids] of Object.entries(sections))for(const name of ids)document.getElementById(name).hidden=key!==page;links.forEach(a=>{if(a.dataset.page===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});document.getElementById('appContext').textContent=labels[page];document.title=labels[page]+'｜龍正・星沐';window.scrollTo(0,0);if(id==='journey'||id.startsWith('work'))requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start',behavior:'auto'}));}document.documentElement.classList.add('app-on');window.addEventListener('hashchange',show);document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();show();}});show();})();
 </script>
 </body></html>
+
 
 
 
