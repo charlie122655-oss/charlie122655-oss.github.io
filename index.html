@@ -56,13 +56,70 @@ h2{letter-spacing:.025em;color:#f6f3ff}
 @media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0;gap:.8rem;padding-top:2.1rem}.sky-map{width:min(100%,400px);min-height:300px;justify-self:center}.sky-map .visual{width:100%;height:300px}.p1{left:68%;top:12%}.p2{left:1%;top:50%}.p3{left:64%;top:72%}.sky-caption{bottom:-.4rem}.hero::before{inset:0 -10px 45%}.region{scroll-margin-top:145px}.card{scroll-margin-top:145px}header{position:relative}nav{gap:.3rem}.links{gap:.25rem;flex-wrap:wrap}.links a{min-height:40px;display:inline-flex;align-items:center}body{background-size:auto 830px}}
 @media(max-width:370px){.sky-map{min-height:265px}.sky-map .visual{height:260px}.planet-link{font-size:.68rem;min-width:60px}.planet-link i{width:41px;height:41px}}
 @media(prefers-reduced-motion:reduce){body::before,.star-sparks span,.meteor,.sky-map .visual,.planet-link i,.orbit-dash{animation:none!important}.meteor{display:none}}
+
+/* STARMU APP SHELL V8 */
+:root{--ink:#f9fbff;--muted:#d3def0;--cyan:#b2f8ff;--gold:#ffe3a9;--panel:#121e38;--line:#405776;--dock:#10192e}
+[hidden]{display:none!important}
+.app-dock,.app-context,.app-home-extra{display:none}
+html.app-on{scroll-behavior:auto}
+.app-on .app-dock{display:flex;position:fixed;z-index:10;background:#0b1529f7;border:1px solid #39516b;box-shadow:0 0 28px #06081690;flex-direction:column;gap:8px;padding:14px}
+.app-on .app-dock a{display:flex;align-items:center;gap:13px;color:#d7e2f7;text-decoration:none;font-weight:700;border-radius:14px;min-height:56px;padding:10px 12px;transition:background .16s,color .16s}
+.app-on .app-dock a:focus-visible{outline:3px solid #ffe3a9;outline-offset:1px}
+.app-on .app-dock a[aria-current="page"]{background:linear-gradient(120deg,#a5edff,#d1c4ff);color:#13243d;box-shadow:0 6px 20px #9aabf737}
+.app-on .app-dock a:hover:not([aria-current]){background:#203252;color:#fff}
+.app-dock .ico{display:grid;place-items:center;font-size:1.45rem;font-weight:800;line-height:1;min-width:26px}
+.app-dock .dock-label{white-space:nowrap}
+.app-dock .dock-heading{padding:13px 9px 8px;color:#9fb5d5;letter-spacing:.15em;font-size:.72rem;font-weight:750}
+.app-dock .dock-foot{margin-top:auto;font-size:.8rem;color:#b8cae3;padding:10px;line-height:1.6}
+.app-on header{position:fixed;left:0;right:0;top:0;height:68px;background:#0b1529fa;border-bottom:1px solid #41546c;z-index:11;backdrop-filter:none}
+.app-on header nav{min-height:68px;height:68px;width:100%;padding:0 22px;gap:9px;flex-wrap:nowrap}
+.app-on .brand{white-space:nowrap;text-decoration:none;display:flex;align-items:center;letter-spacing:.1em}
+.app-on .brand span{display:grid;place-items:center;background:linear-gradient(135deg,#a5edff,#d1c4ff);color:#172949;border-radius:13px;width:36px;height:36px;margin-right:10px;font-size:1.25rem}
+.app-on .links{margin-left:auto;gap:0}
+.app-on .links>a{display:none}
+.app-on .app-context{display:block;font-weight:750;font-size:.95rem;color:#eef4ff;white-space:nowrap;margin-left:20px}
+.app-on main.wrap{padding-top:88px;padding-bottom:42px;min-height:100dvh}
+.app-on footer{display:none}
+.app-on .hero{padding:20px 24px 30px;min-height:400px;gap:1.3rem;background:linear-gradient(125deg,#111d36ee,#1c2144d9);border:1px solid #4a6387;border-radius:25px;box-shadow:0 10px 40px #070c20b5}
+.app-on .hero::before{display:none}
+.app-on h1{font-size:clamp(2.5rem,5.1vw,4.2rem)}
+.app-on h1 em{font-size:clamp(1.9rem,3.65vw,3.1rem);color:#b7f6ff}
+.app-on .hero .intro{color:#e4eafa}
+.app-on .hero .sky-map{min-height:300px}
+.app-on .sky-map .visual{max-height:340px}
+.app-on .hero .eyebrow,.app-on .eyebrow{color:#c5ceff}
+.app-on .app-home-extra{display:block;padding:22px 0 0}
+.app-section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 0 12px}
+.app-section-title h2{font-size:1.4rem;font-weight:800;margin:0}
+.app-section-title>span{font-size:.82rem;color:#d2def4}
+.launch-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.launch-tile{display:flex;flex-direction:column;gap:9px;min-height:145px;background:linear-gradient(150deg,#283b5b,#141f38);border:1px solid #456282;border-radius:19px;padding:15px;text-decoration:none;box-shadow:0 8px 24px #070b1980;color:#f9fbff}
+.launch-tile:nth-child(2){background:linear-gradient(150deg,#3d2f60,#171e3b)}.launch-tile:nth-child(3){background:linear-gradient(150deg,#36524d,#152d35)}.launch-tile:nth-child(4){background:linear-gradient(150deg,#4b3c58,#232039)}
+.launch-tile:hover{border-color:#c0d3ff;transform:translateY(-2px)}
+.launch-tile strong{font-size:1.08rem;color:#fff;line-height:1.35}
+.launch-tile small{color:#dee8f7;line-height:1.45;font-size:.86rem}
+.tile-icon{display:grid;place-items:center;width:43px;height:43px;border-radius:14px;background:#c8eafd;color:#1a2b49;font-size:1.45rem;font-weight:800}
+.launch-tile:nth-child(2) .tile-icon{background:#d5c5ff}.launch-tile:nth-child(3) .tile-icon{background:#b3f4dc}.launch-tile:nth-child(4) .tile-icon{background:#ffd4e9}
+.app-on .region{background:#101a2fe8;border-radius:22px;padding:25px;margin-bottom:15px;border:1px solid #3b526d;box-shadow:0 8px 24px #060c1b85;scroll-margin-top:86px}
+.app-on .region::before{display:none}
+.app-on .region h2{color:#fff}
+.app-on .bio-copy,.app-on .lead,.app-on .card ul,.app-on .portrait p,.app-on .journey p,.app-on .vision p,.app-on .muted,.app-on .download-note{color:#dce7f4}
+.app-on .card,.app-on .portrait article,.app-on .journey article,.app-on .lab{background:linear-gradient(140deg,#20334f,#17233b);border-color:#58718b}
+.app-on .card{border-top:3px solid var(--accent,#a7f9ff);scroll-margin-top:88px}
+.app-on .card p,.app-on .card h3,.app-on .portrait h3,.app-on .journey h3{color:#f7fbff}.app-on .card .download-note{color:#dce7f4}
+.app-on .card .tag{background:#10192e;color:#ffe3a9;border-color:#6b7895}
+.app-on .launch .btn{color:#d9faff;background:#1c3857}
+@media(min-width:900px){.app-on .app-dock{top:82px;bottom:14px;left:14px;width:177px;border-radius:20px}.app-on main.wrap{margin-left:211px;margin-right:22px;width:calc(100% - 233px);max-width:1300px}.app-on .hero{grid-template-columns:1.1fr .9fr}.app-on .hero .sky-map{min-height:310px}.app-on .app-context{margin-left:35px}}
+@media(max-width:899px){.app-on .app-dock{left:0;right:0;bottom:0;flex-direction:row;justify-content:space-around;align-items:stretch;gap:2px;padding:5px 4px calc(5px + env(safe-area-inset-bottom));border-radius:16px 16px 0 0}.app-on .app-dock a{flex:1;flex-direction:column;gap:4px;justify-content:center;min-height:58px;padding:5px 0;font-size:.76rem}.app-dock .ico{font-size:1.25rem}.app-dock .dock-heading,.app-dock .dock-foot{display:none}.app-on main.wrap{padding-top:80px;padding-bottom:88px;width:calc(100% - 24px);margin:auto}.app-on .hero{grid-template-columns:1fr;padding:18px 16px 23px;min-height:0}.app-on header nav{padding-inline:12px}.app-on header{height:62px}.app-on header nav{height:62px;min-height:62px}.app-on .brand{font-size:.89rem;letter-spacing:.03em}.app-on .brand span{width:30px;height:30px;margin-right:6px}.app-on .app-context{margin-left:4px;font-size:.86rem}.app-on .motion{padding:.2rem .56rem;font-size:.72rem;min-height:38px}.app-on .hero .sky-map{min-height:260px;width:min(100%,360px);margin:auto}.app-on .hero .sky-map .visual{height:260px}.app-on .hero .intro{font-size:.94rem}.app-on .region{padding:17px 14px;scroll-margin-top:74px}.app-on .card{scroll-margin-top:74px}.launch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.launch-tile{padding:12px;min-height:130px}.app-on .app-home-extra{padding-top:17px}.app-on .bio-copy{font-size:1rem}}
+@media(max-width:370px){.app-on .brand{font-size:.72rem}.app-on .app-context{font-size:.75rem}.app-on .motion{font-size:.65rem}.app-on .app-dock a{font-size:.69rem}.app-on .hero .sky-map{min-height:240px}.app-on .hero .sky-map .visual{height:240px}}
+@media(prefers-reduced-motion:reduce){.launch-tile,.app-dock a{transition:none}}
 </style>
 </head>
 <body>
 <div class="star-sparks" aria-hidden="true"><span style="left:7%;top:11%;animation-delay:-0s"></span><span style="left:50%;top:78%;animation-delay:-0.43s"></span><span style="left:93%;top:48%;animation-delay:-0.86s"></span><span style="left:37%;top:18%;animation-delay:-1.29s"></span><span style="left:80%;top:85%;animation-delay:-1.72s"></span><span style="left:24%;top:55%;animation-delay:-2.15s"></span><span style="left:67%;top:25%;animation-delay:-2.58s"></span><span style="left:11%;top:92%;animation-delay:-3.01s"></span><span style="left:54%;top:62%;animation-delay:-3.44s"></span><span style="left:97%;top:32%;animation-delay:-0s"></span><span style="left:41%;top:2%;animation-delay:-0.43s"></span><span style="left:84%;top:69%;animation-delay:-0.86s"></span><span style="left:28%;top:39%;animation-delay:-1.29s"></span><span style="left:71%;top:9%;animation-delay:-1.72s"></span><span style="left:15%;top:76%;animation-delay:-2.15s"></span><span style="left:58%;top:46%;animation-delay:-2.58s"></span><span style="left:2%;top:16%;animation-delay:-3.01s"></span><span style="left:45%;top:83%;animation-delay:-3.44s"></span><span style="left:88%;top:53%;animation-delay:-0s"></span><span style="left:32%;top:23%;animation-delay:-0.43s"></span><span style="left:75%;top:90%;animation-delay:-0.86s"></span><span style="left:19%;top:60%;animation-delay:-1.29s"></span><span style="left:62%;top:30%;animation-delay:-1.72s"></span><span style="left:6%;top:0%;animation-delay:-2.15s"></span><span style="left:49%;top:67%;animation-delay:-2.58s"></span><span style="left:92%;top:37%;animation-delay:-3.01s"></span><span style="left:36%;top:7%;animation-delay:-3.44s"></span><span style="left:79%;top:74%;animation-delay:-0s"></span><span style="left:23%;top:44%;animation-delay:-0.43s"></span><span style="left:66%;top:14%;animation-delay:-0.86s"></span><span style="left:10%;top:81%;animation-delay:-1.29s"></span><span style="left:53%;top:51%;animation-delay:-1.72s"></span><span style="left:96%;top:21%;animation-delay:-2.15s"></span><span style="left:40%;top:88%;animation-delay:-2.58s"></span><i class="meteor"></i></div>
 <a class="skip" href="#main">跳到主要內容</a>
-<header><nav class="wrap" aria-label="主要導覽"><a class="brand" href="#top"><span aria-hidden="true">✦</span>星沐 STARMU</a><div class="links"><a href="#about">關於我</a><a href="#journey">生涯與興趣</a><a href="#projects">作品</a><a href="#lab">互動示範</a><a href="#process">協作方式</a><button class="motion" id="motion" type="button" aria-pressed="false">暫停動態</button></div></nav></header>
-<main id="main" class="wrap">
+<header><nav class="wrap" aria-label="主要導覽"><a class="brand" href="#top"><span aria-hidden="true">✦</span>星沐 STARMU</a><span class="app-context" id="appContext">星沐首頁</span><div class="links"><a href="#about">關於我</a><a href="#journey">生涯與興趣</a><a href="#projects">作品</a><a href="#lab">互動示範</a><a href="#process">協作方式</a><button class="motion" id="motion" type="button" aria-pressed="false">暫停動態</button></div></nav></header>
+<nav class="app-dock" aria-label="應用程式導覽"><span class="dock-heading">STARMU SPACE</span><a href="#top" data-page="home"><span class="ico" aria-hidden="true">⌂</span><span class="dock-label">首頁</span></a><a href="#about" data-page="profile"><span class="ico" aria-hidden="true">◉</span><span class="dock-label">關於我</span></a><a href="#projects" data-page="projects"><span class="ico" aria-hidden="true">✦</span><span class="dock-label">作品集</span></a><a href="#lab" data-page="lab"><span class="ico" aria-hidden="true">▥</span><span class="dock-label">互動</span></a><a href="#process" data-page="process"><span class="ico" aria-hidden="true">◎</span><span class="dock-label">協作</span></a><span class="dock-foot">AI × PROJECTS<br>期末成果展示</span></nav><main id="main" class="wrap">
 <section class="hero" id="top" aria-labelledby="hero-title">
 <div><p class="eyebrow">期末成果展示 ｜ AI × PROJECTS</p><h1 id="hero-title">我是龍正。<em>讓想法成為作品。</em></h1><p class="intro">我熱愛心理學、哲學與玄學，也喜歡科技、管理與創作。我用 AI 把學習與研究的問題變成能操作、能驗證的成果。</p><div class="actions"><a class="btn primary" href="#projects">查看我的作品 ↓</a><a class="btn" href="#lab">試玩證據看板</a></div></div>
 <div class="sky-map"><svg class="visual" viewBox="0 0 450 380" aria-hidden="true" focusable="false">
@@ -74,6 +131,7 @@ h2{letter-spacing:.025em;color:#f6f3ff}
 <text x="225" y="195" text-anchor="middle" fill="#052c3b" font-weight="800" font-size="14" letter-spacing="3">STARMU</text>
 </svg><a class="planet-link p1" href="#work001"><i>001</i><span>投資學院</span></a><a class="planet-link p2" href="#work002"><i>002</i><span>專案工作台</span></a><a class="planet-link p3" href="#work003"><i>003</i><span>財務研究</span></a><span class="sky-caption">✧ 點選行星，探索我的作品 ✧</span></div>
 </section>
+<section id="home-extra" class="app-home-extra"><div class="app-section-title"><h2>探索星沐</h2><span>選擇要開啟的空間</span></div><div class="launch-grid"><a class="launch-tile" href="#about"><span class="tile-icon" aria-hidden="true">◉</span><strong>我的故事</strong><small>生涯、興趣與未來願景</small></a><a class="launch-tile" href="#projects"><span class="tile-icon" aria-hidden="true">✦</span><strong>我的作品</strong><small>5 個 AI 協作成果與原生 App</small></a><a class="launch-tile" href="#lab"><span class="tile-icon" aria-hidden="true">▥</span><strong>證據看板</strong><small>試玩虛構案例的驗證紀錄</small></a><a class="launch-tile" href="#process"><span class="tile-icon" aria-hidden="true">◎</span><strong>AI 協作方式</strong><small>從需求到實作、審查與驗收</small></a></div></section>
 <section class="region bio" id="about" aria-labelledby="about-title">
 <div class="bio-head"><div><p class="eyebrow">01 / ABOUT</p><h2 id="about-title">關於我</h2></div>
 <div class="bio-copy"><p class="bio-lead">哈囉，我是龍正。一名正在學習管理、經濟學與 AI 工具的學生。</p>
@@ -113,6 +171,8 @@ h2{letter-spacing:.025em;color:#f6f3ff}
 <script>
 (()=>{const b=document.getElementById('motion');if(!b)return;b.addEventListener('click',()=>{const paused=document.body.classList.toggle('motion-off');b.setAttribute('aria-pressed',String(paused));b.textContent=paused?'恢復動態':'暫停動態';});})();
 (()=>{const filter=document.getElementById('filter'),check=document.getElementById('check'),status=document.getElementById('status'),rows=[...document.querySelectorAll('#rows li')];function render(){const selected=filter.value;let count=0;for(const row of rows){row.hidden=selected!=='all'&&row.dataset.state!==selected;if(!row.hidden)count++;}status.textContent='顯示 '+count+' 筆虛構紀錄。';}filter.addEventListener('change', render);check.addEventListener('click',()=>{const shown=rows.filter(row=>!row.hidden);const eligible=shown.filter(row=>row.dataset.state==='verified'&&row.dataset.evidence==='yes');status.textContent='目前顯示 '+shown.length+' 筆，其中 '+eligible.length+' 筆可列入示範驗證計數；此結果不代表正式驗收。';});})();
+(()=>{const sections={home:['top','home-extra'],profile:['about','journey'],projects:['projects'],lab:['lab'],process:['process']};const labels={home:'星沐首頁',profile:'個人簡介',projects:'成果作品集',lab:'互動示範',process:'AI 協作'};const map={top:'home',main:'home',about:'profile',journey:'profile',projects:'projects',work001:'projects',work002:'projects',work003:'projects',workstock:'projects',workaudit:'projects',lab:'lab',process:'process'};const links=[...document.querySelectorAll('.app-dock a')];function show(){let id=location.hash.slice(1)||'top';let page=map[id]||'home';for(const [key,ids] of Object.entries(sections))for(const name of ids)document.getElementById(name).hidden=key!==page;links.forEach(a=>{if(a.dataset.page===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});document.getElementById('appContext').textContent=labels[page];document.title=labels[page]+'｜龍正・星沐';window.scrollTo(0,0);if(id==='journey'||id.startsWith('work'))requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start',behavior:'auto'}));}document.documentElement.classList.add('app-on');window.addEventListener('hashchange',show);document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();show();}});show();})();
 </script>
 </body></html>
+
 
