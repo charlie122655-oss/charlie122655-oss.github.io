@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-Hant-TW">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="龍正的期末作品集：展示我如何運用 AI 規劃、製作、測試與核對成果。"><meta name="theme-color" content="#071424">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="龍正的期末作品集：展示我如何運用 AI 規劃、製作、測試與核對成果。"><meta name="color-scheme" content="only light"><meta name="theme-color" content="#071424">
 <title>龍正｜星沐・AI 協作作品集</title>
 <style>
 :root{color-scheme:dark;--bg:#071424;--panel:#0c2033;--ink:#f0f7ff;--muted:#b3c5db;--line:#28435d;--cyan:#78eff3;--gold:#ffda92;--r:20px}
@@ -310,6 +310,25 @@ body::before{background:radial-gradient(ellipse at 90% 0%,#132c48 0,transparent 
 /* V13: vivid theme surfaces, independently distinguished from the dark shell */
 .app-on .launch-tile:hover,.app-on .card:hover,.app-on .portrait article:hover,.app-on .journey article:hover,.feature-card:hover{filter:brightness(1.04)}
 .app-on .launch-tile strong,.feature-caption strong,.app-on .portrait article h3,.app-on .card h3{color:#fff}.app-on .launch-tile small,.feature-caption span,.app-on .portrait article p,.app-on .card ul{color:#F3F6FB}
+
+/* V14: the site owns its dark theme; don't let mobile browser recolor it. */
+:root{color-scheme:only light}
+.app-on .p1{--pale:#6BE2FF;--ring:#6BE2FF}.app-on .p2{--pale:#BAA4FF;--ring:#BAA4FF}.app-on .p3{--pale:#FFD06B;--ring:#FFD06B}
+.app-on .sky-map .planet-link i{background-color:var(--pale);color:#10263b;box-shadow:0 4px 18px #050a1366}
+.app-on .app-context{border-left-color:transparent}.app-on header button,.app-on header label{border-color:transparent!important}
+@media(max-width:899px){
+ .app-on main.wrap{width:100%;max-width:100%;min-width:0;margin-inline:auto;padding-inline:14px;padding-bottom:calc(110px + env(safe-area-inset-bottom,0px));}
+ .app-on .app-home-extra,.app-on .hero,.app-on .region,.app-on .feature-feed,.app-on .launch-grid,.app-on .feature-grid{min-width:0;max-width:100%;}
+ .app-on .app-section-title{flex-wrap:wrap;gap:5px 12px;align-items:baseline;margin-right:0;}
+ .app-on .app-section-title h2{flex:0 0 auto;max-width:100%;overflow-wrap:anywhere;}
+ .app-on .app-section-title>span{flex:0 1 auto;min-width:0;max-width:100%;text-align:right;overflow-wrap:anywhere;white-space:normal;}
+ .app-on .launch-tile,.feature-card{min-width:0;overflow-wrap:anywhere;}
+ .app-on .launch-tile strong,.app-on .launch-tile small{max-width:100%;white-space:normal;}
+ .app-on .sky-map .planet-link span{max-width:100%;text-align:center;white-space:normal;overflow-wrap:anywhere;}
+ .app-on .app-dock{background:#151e2a;bottom:calc(8px + env(safe-area-inset-bottom,0px));}
+ .app-on .app-dock a{min-width:0;}
+ .app-on .feature-caption span{white-space:normal;}
+}
 </style>
 </head>
 <body>
@@ -371,6 +390,7 @@ body::before{background:radial-gradient(ellipse at 90% 0%,#132c48 0,transparent 
 (()=>{const sections={home:['top','home-extra'],profile:['about','journey'],projects:['projects'],lab:['lab'],process:['process']};const labels={home:'星沐首頁',profile:'個人簡介',projects:'成果作品集',lab:'互動示範',process:'AI 協作'};const map={top:'home',main:'home',about:'profile',journey:'profile',projects:'projects',work001:'projects',work002:'projects',work003:'projects',workstock:'projects',workaudit:'projects',lab:'lab',process:'process'};const links=[...document.querySelectorAll('.app-dock a')];function show(){let id=location.hash.slice(1)||'top';let page=map[id]||'home';for(const [key,ids] of Object.entries(sections))for(const name of ids)document.getElementById(name).hidden=key!==page;links.forEach(a=>{if(a.dataset.page===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});document.getElementById('appContext').textContent=labels[page];document.title=labels[page]+'｜龍正・星沐';window.scrollTo(0,0);if(id==='journey'||id.startsWith('work'))requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start',behavior:'auto'}));}document.documentElement.classList.add('app-on');window.addEventListener('hashchange',show);document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();show();}});show();})();
 </script>
 </body></html>
+
 
 
 
