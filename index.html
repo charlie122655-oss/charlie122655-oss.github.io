@@ -341,7 +341,8 @@ body.sky-lit .star-sparks{opacity:1}
 body.sky-lit .star-sparks span{box-shadow:0 0 18px #b2f8ff,0 0 6px #fff}
 .app-on .hero h1 em{background:linear-gradient(100deg,#8ee9ff,#c9b8ff,#ffe3a9,#8ee9ff);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:title-flow 7s ease-in-out infinite}
 @keyframes title-flow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-.app-on .sky-map{position:relative;isolation:isolate}
+.app-on .sky-map{position:relative;isolation:isolate;overflow:hidden}
+html,body{overflow-x:clip}
 .app-on .sky-map::after{content:"";position:absolute;inset:-20%;z-index:0;pointer-events:none;background:radial-gradient(circle at 22% 30%,rgba(107,226,255,.20),transparent 34%),radial-gradient(circle at 78% 22%,rgba(186,164,255,.22),transparent 36%),radial-gradient(circle at 62% 82%,rgba(255,208,107,.16),transparent 34%);animation:aurora-drift 9s ease-in-out infinite alternate}
 @keyframes aurora-drift{from{transform:translate3d(-2%,-1%,0) scale(1)}to{transform:translate3d(2%,2%,0) scale(1.06)}}
 .app-on .sky-map .visual{position:relative;z-index:1;transform:translate3d(calc(var(--mx,0)*6px),calc(var(--my,0)*4px),0);transition:transform .35s ease-out}
@@ -357,10 +358,10 @@ body.sky-lit .star-sparks span{box-shadow:0 0 18px #b2f8ff,0 0 6px #fff}
 @keyframes ring-spin{to{transform:rotate(360deg)}}
 .app-on .sky-map .planet-link:active i{animation:planet-pop .55s cubic-bezier(.2,1.6,.35,1)}
 @keyframes planet-pop{0%{transform:scale(1)}35%{transform:scale(.86) rotate(-4deg)}70%{transform:scale(1.16) rotate(3deg)}100%{transform:scale(1)}}
-.planet-burst,.sky-burst{position:absolute;left:50%;top:42%;width:7px;height:7px;margin:-3px;border-radius:50%;pointer-events:none;z-index:5;background:#fff;box-shadow:0 0 12px currentColor;animation:burst-fly .75s cubic-bezier(.15,.75,.3,1) forwards}
+.planet-burst,.sky-burst{position:absolute;left:50%;top:42%;width:7px;height:7px;margin:-3px;border-radius:50%;pointer-events:none;z-index:5;background:#fff;box-shadow:0 0 12px currentColor;animation:burst-fly 1s cubic-bezier(.15,.75,.3,1) forwards}
 .sky-burst{left:var(--x);top:var(--y)}
 @keyframes burst-fly{0%{opacity:1;transform:translate(0,0) scale(1)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.25)}}
-.sky-ripple{position:absolute;left:var(--x);top:var(--y);width:18px;height:18px;margin:-9px;border:2px solid #b2f8ff;border-radius:50%;pointer-events:none;z-index:4;animation:ripple-out .8s ease-out forwards}
+.sky-ripple{position:absolute;left:var(--x);top:var(--y);width:18px;height:18px;margin:-9px;border:2px solid #b2f8ff;border-radius:50%;pointer-events:none;z-index:4;animation:ripple-out 1.15s ease-out forwards}
 @keyframes ripple-out{to{opacity:0;transform:scale(4.2)}}
 .reveal-ready{opacity:0;transform:translateY(22px) scale(.985);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.8,.25,1);transition-delay:var(--reveal-delay,0ms)}
 .reveal-ready.is-visible{opacity:1;transform:none}
