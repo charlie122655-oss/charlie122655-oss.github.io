@@ -51,6 +51,10 @@ function readForm(){const r={};for(const id of ids){const v=$(id).value.trim();r
 function render(){if(!last)return;const status=$("filter").value;const container=$("issues");container.replaceChildren();for(const o of last.filter(x=>status==="all"||x.status===status)){const item=document.createElement("article");item.className="issue";const badge=document.createElement("span");badge.className="badge "+o.status;badge.textContent={error:"明確錯誤",unknown:"待確認",pass:"規則相符"}[o.status];const head=document.createElement("strong");head.textContent=" 第 "+o.page+" 頁 · "+o.id;const p=document.createElement("p");p.textContent=o.detail;const q=document.createElement("p");q.className="muted";q.textContent="建議："+o.suggestion;item.append(badge,head,p,q);container.append(item)}}
 function run(){const r=readForm();last=audit(r);const c={error:0,unknown:0,pass:0};for(const o of last)c[o.status]++;$("errors").textContent=c.error;$("unknowns").textContent=c.unknown;$("passes").textContent=c.pass;$("resultHint").textContent="8 項欄位規則檢查完成；不等於報告正式通過。";$("filter").value="all";render();report="# 星沐報告健檢 V0.2\n報告："+(r.title||"未命名")+"\n明確錯誤 "+c.error+"；待確認 "+c.unknown+"；規則相符 "+c.pass+"\n\n"+last.map(o=>"- 第 "+o.page+" 頁｜"+({error:"錯誤",unknown:"待確認",pass:"相符"}[o.status])+"｜"+o.id+"："+o.detail+"；建議："+o.suggestion).join("\n")+"\n\n限制：人工結構化欄位，未分析原始文件、版面、真實證據或全部邏輯。";$("preview").textContent=report;$("exportStatus").textContent="";$("results").scrollIntoView({behavior:"smooth",block:"start"})}
 $("flawed").onclick=()=>
+setForm(bad);$("clean").onclick=()=>setForm(base);$("run").onclick=run;$("filter").onchange=render;
+for(const id of ids)$(id).addEventListener("input",()=>{if(last){last=null;report="";$("resultHint").textContent="資料已修改，請重新健檢。";$("issues").replaceChildren();for(const x of ["errors","unknowns","passes"])$(x).textContent="0";$("preview").textContent="尚未健檢"}});
+$("copy").onclick=async()=>{if(!report){$("exportStatus").textContent="請先執行健檢。";return}try{await navigator.clipboard.writeText(report);$("exportStatus").textContent="已複製。"}catch(e){$("exportStatus").textContent="剪貼簿不可用，請展開報告手動複製。"}};
+$("download").onclick=()=>{if(!report){$("exportStatus").textContent="請先執行健檢。";return}const u=URL.createObjectURL(new Blob([report],{type:"text/plain;charset=utf-8"})),a=document.createElement("a");a.href=u;a.download="星沐報告健檢.txt";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);$("exportStatus").textContent="已提出下載，請確認檔案。"};
 const fileInput=$("fileInput"),dropZone=$("dropZone"),fileStatus=$("fileStatus"),clearFile=$("clearFile"),extractedBox=$("extractedBox"),extractedText=$("extractedText");
 let pdfJsPromise=null;
 function resetResults(message){last=null;report="";$("inputError").textContent="";$("resultHint").textContent=message;$("issues").replaceChildren();for(const id of ["errors","unknowns","passes"])$(id).textContent="0";$("preview").textContent="尚未健檢";$("exportStatus").textContent=""}
@@ -116,10 +120,5 @@ clearFile.onclick=()=>{fileInput.value="";clearFile.hidden=true;extractedBox.hid
 for(const eventName of ["dragenter","dragover"]){dropZone.addEventListener(eventName,event=>{event.preventDefault();dropZone.classList.add("drag")})}
 for(const eventName of ["dragleave","drop"]){dropZone.addEventListener(eventName,event=>{event.preventDefault();dropZone.classList.remove("drag")})}
 dropZone.addEventListener("drop",event=>handleFile(event.dataTransfer.files[0]));
-
-setForm(bad);$("clean").onclick=()=>setForm(base);$("run").onclick=run;$("filter").onchange=render;
-for(const id of ids)$(id).addEventListener("input",()=>{if(last){last=null;report="";$("resultHint").textContent="資料已修改，請重新健檢。";$("issues").replaceChildren();for(const x of ["errors","unknowns","passes"])$(x).textContent="0";$("preview").textContent="尚未健檢"}});
-$("copy").onclick=async()=>{if(!report){$("exportStatus").textContent="請先執行健檢。";return}try{await navigator.clipboard.writeText(report);$("exportStatus").textContent="已複製。"}catch(e){$("exportStatus").textContent="剪貼簿不可用，請展開報告手動複製。"}};
-$("download").onclick=()=>{if(!report){$("exportStatus").textContent="請先執行健檢。";return}const u=URL.createObjectURL(new Blob([report],{type:"text/plain;charset=utf-8"})),a=document.createElement("a");a.href=u;a.download="星沐報告健檢.txt";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);$("exportStatus").textContent="已提出下載，請確認檔案。"};
 setForm(bad);
 </script></body></html>
