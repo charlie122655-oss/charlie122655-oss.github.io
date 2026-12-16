@@ -486,6 +486,17 @@ body::after{content:"";position:fixed;inset:-12%;z-index:-1;pointer-events:none;
  .app-on .feature-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
  .app-on .portrait,.app-on .journey{grid-template-columns:1fr}
 }
+
+/* V18: fixed header isolation and typography polish. */
+.app-on header{height:62px;background:rgba(13,22,39,.94);border-bottom:1px solid rgba(145,184,238,.28);box-shadow:0 8px 24px rgba(0,0,0,.28);backdrop-filter:blur(16px) saturate(1.25);-webkit-backdrop-filter:blur(16px) saturate(1.25)}
+.app-on header nav.wrap{width:100%;max-width:none;min-height:62px;height:62px;margin:0;padding:0 14px;box-sizing:border-box}
+.app-on .hero h1{letter-spacing:-.045em;text-wrap:balance}
+.app-on .hero h1 em{letter-spacing:-.035em}
+.app-on .launch-tile,.app-on .portrait article,.app-on .journey article,.app-on .flow li{text-align:left;text-wrap:pretty;word-break:normal;overflow-wrap:break-word}
+@media(max-width:760px){
+ .app-on header nav.wrap{padding-inline:12px}
+ .app-on .portrait p,.app-on .journey p{font-size:.82rem;line-height:1.58}
+}
 </style>
 </head>
 <body>
