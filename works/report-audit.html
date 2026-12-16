@@ -1,11 +1,20 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>星沐報告健檢 · V0.1</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>星沐報告健檢 · V0.2</title>
 <style>
-:root{font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;color:#193b36;background:#eef5f2;line-height:1.6;--ink:#193b36;--green:#24634e;--line:#c5dfd2;--white:#fff;--red:#a33535;--amber:#82521a}*{box-sizing:border-box}body{margin:0}main{max-width:880px;margin:auto;padding:20px 16px 48px}header{padding:14px 0 10px}h1{font-size:clamp(1.8rem,6vw,2.6rem);line-height:1.15;margin:8px 0}h2{font-size:1.2rem;margin:0 0 12px}p{margin:8px 0}.kicker{font-size:.85rem;color:var(--green);font-weight:700;letter-spacing:.08em}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:18px;margin:14px 0;box-shadow:0 4px 16px #14462b09}.hint{background:#e4f2ea;border-left:4px solid var(--green);padding:12px;border-radius:8px;font-size:.94rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{display:block;font-size:.9rem;font-weight:600}input,select,textarea,button{font:inherit}input,select,textarea{width:100%;min-height:48px;border:1px solid #a9c8ba;border-radius:10px;padding:8px 10px;background:#fff;color:var(--ink);margin-top:5px}textarea{resize:vertical;min-height:80px}button{min-height:48px;border:1px solid var(--line);border-radius:12px;padding:10px 16px;background:#f5faf7;color:var(--ink);font-weight:700;cursor:pointer}.primary{background:var(--green);color:white;border-color:var(--green)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d18a31;outline-offset:3px}.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.actions button{flex:1 1 auto}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.metric{background:#eff6f1;padding:12px;text-align:center;border-radius:12px}.metric b{display:block;font-size:1.8rem}.issue{padding:14px 0;border-top:1px solid var(--line)}.badge{font-size:.82rem;font-weight:700;padding:3px 8px;border-radius:8px;display:inline-block}.error{color:var(--red);background:#fce8e5}.unknown{color:var(--amber);background:#fff0d7}.pass{color:#1c6044;background:#e2f5e8}.muted{color:#49665b;font-size:.9rem}details{margin:12px 0;padding:10px;border:1px solid var(--line);border-radius:12px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}.sr{position:absolute;left:-9999px}.report{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto;background:#f4f7f5;padding:12px;border-radius:10px;font-size:.92rem}.errorText{color:var(--red)}.full{grid-column:1/-1}@media(max-width:420px){.grid{grid-template-columns:1fr}.card{padding:14px}.metric{padding:7px}.metric b{font-size:1.5rem}}
+:root{font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;color:#193b36;background:#eef5f2;line-height:1.6;--ink:#193b36;--green:#24634e;--line:#c5dfd2;--white:#fff;--red:#a33535;--amber:#82521a}*{box-sizing:border-box}body{margin:0}main{max-width:880px;margin:auto;padding:20px 16px 48px}header{padding:14px 0 10px}h1{font-size:clamp(1.8rem,6vw,2.6rem);line-height:1.15;margin:8px 0}h2{font-size:1.2rem;margin:0 0 12px}p{margin:8px 0}.kicker{font-size:.85rem;color:var(--green);font-weight:700;letter-spacing:.08em}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:18px;margin:14px 0;box-shadow:0 4px 16px #14462b09}.hint{background:#e4f2ea;border-left:4px solid var(--green);padding:12px;border-radius:8px;font-size:.94rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{display:block;font-size:.9rem;font-weight:600}input,select,textarea,button{font:inherit}input,select,textarea{width:100%;min-height:48px;border:1px solid #a9c8ba;border-radius:10px;padding:8px 10px;background:#fff;color:var(--ink);margin-top:5px}textarea{resize:vertical;min-height:80px}button{min-height:48px;border:1px solid var(--line);border-radius:12px;padding:10px 16px;background:#f5faf7;color:var(--ink);font-weight:700;cursor:pointer}.primary{background:var(--green);color:white;border-color:var(--green)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d18a31;outline-offset:3px}.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.actions button{flex:1 1 auto}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.metric{background:#eff6f1;padding:12px;text-align:center;border-radius:12px}.metric b{display:block;font-size:1.8rem}.issue{padding:14px 0;border-top:1px solid var(--line)}.badge{font-size:.82rem;font-weight:700;padding:3px 8px;border-radius:8px;display:inline-block}.error{color:var(--red);background:#fce8e5}.unknown{color:var(--amber);background:#fff0d7}.pass{color:#1c6044;background:#e2f5e8}.muted{color:#49665b;font-size:.9rem}details{margin:12px 0;padding:10px;border:1px solid var(--line);border-radius:12px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}.sr{position:absolute;left:-9999px}.report{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto;background:#f4f7f5;padding:12px;border-radius:10px;font-size:.92rem}.errorText{color:var(--red)}.full{grid-column:1/-1}.upload{border:2px dashed #8fbaa6;background:#f3faf6;border-radius:16px;padding:18px;text-align:center;margin:0 0 14px;transition:.2s}.upload.drag{background:#e0f2e7;border-color:var(--green)}.upload strong{display:block;font-size:1.05rem;margin-bottom:4px}.upload p{margin:4px 0}.upload input{position:absolute;left:-9999px}.upload .actions{justify-content:center;margin-top:12px}.upload .actions button{flex:0 1 auto}.file-status{font-weight:700;color:var(--green)}.extracted{max-height:220px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f7f5;border-radius:10px;padding:12px;font-size:.9rem;text-align:left}@media(max-width:420px){.grid{grid-template-columns:1fr}.card{padding:14px}.metric{padding:7px}.metric b{font-size:1.5rem}}
 </style></head><body><p style="padding:0 1rem"><a href="../index.html#projects">← 回作品集</a></p><main>
-<header><div class="kicker">STARMU · 實驗室 / V0.1</div><h1>星沐報告健檢</h1><p>數字、邏輯、證據，一次核對。</p></header>
-<div class="hint"><strong>隔離原型：</strong>僅測試人工整理的虛構報告欄位，不讀取 PDF、PPTX 或 Canva，不使用 AI API，不上傳、儲存或傳送輸入內容。判定只限下列規則，不能取代人工審查。</div>
-<section class="card"><h2>① 選擇資料</h2><div class="actions"><button id="flawed">載入錯誤示範</button><button id="clean">載入正確示範</button></div><p class="muted">可修改每個欄位，觀察健檢變化。空白代表待確認，不等於 0。</p>
+<header><div class="kicker">STARMU · 實驗室 / V0.2</div><h1>星沐報告健檢</h1><p>數字、邏輯、證據，一次核對。</p></header>
+<div class="hint"><strong>隔離原型：</strong>檔案只在你的瀏覽器本機讀取，不上傳伺服器、不使用 AI API、不儲存或傳送內容。系統會嘗試擷取文字並填入欄位，填入結果必須人工核對；判定只限下列規則，不能取代人工審查。</div>
+<section class="card"><h2>① 選擇資料</h2>
+<div class="upload" id="dropZone">
+<strong>上傳報告檔案</strong>
+<p>拖放檔案到這裡，或點選選擇檔案。</p>
+<p class="muted">支援 TXT、MD、CSV、JSON、DOCX、PPTX、PDF，檔案上限 20 MB。檔案只在本機瀏覽器讀取，不會上傳。</p>
+<input id="fileInput" type="file" accept=".txt,.md,.csv,.json,.docx,.pptx,.pdf,text/plain,text/markdown,text/csv,application/json,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.presentationml.presentation,application/pdf">
+<div class="actions"><button type="button" class="primary" id="chooseFile">選擇檔案</button><button type="button" id="clearFile" hidden>清除檔案</button></div>
+<p class="file-status" id="fileStatus" role="status">尚未選擇檔案</p>
+<details id="extractedBox" hidden><summary>查看擷取文字</summary><div class="extracted" id="extractedText"></div></details>
+</div><div class="actions"><button id="flawed">載入錯誤示範</button><button id="clean">載入正確示範</button></div><p class="muted">可修改每個欄位，觀察健檢變化。空白代表待確認，不等於 0。</p>
 <div class="grid">
 <label>報告名稱<input id="title" maxlength="100"></label><label>學員（第1頁）<input id="students" type="number" min="0" step="1"></label><label>工作人員（第1頁）<input id="staff" type="number" min="0" step="1"></label><label>總人數（第1頁）<input id="total" type="number" min="0" step="1"></label>
 <label>活動天數（第1頁）<input id="days" type="number" min="1" step="1"></label><label>餐飲涵蓋對象（第2頁）<select id="scope"><option value="unknown">待確認</option><option value="students">僅學員</option><option value="all">全部人員</option></select></label><label>每日餐次（第2頁）<input id="perDay" type="number" min="1" step="1"></label><label>餐飲人次（第2頁）<input id="meals" type="number" min="0" step="1"></label>
@@ -40,8 +49,75 @@ let last=null,report="";
 function setForm(r){for(const id of ids)$(id).value=Array.isArray(r[id])?r[id].join(", "):r[id]??"";last=null;report="";$("inputError").textContent="";$("resultHint").textContent="示範已載入，請開始健檢。";$("issues").replaceChildren();for(const id of ["errors","unknowns","passes"])$(id).textContent="0";$("preview").textContent="尚未健檢";$("exportStatus").textContent=""}
 function readForm(){const r={};for(const id of ids){const v=$(id).value.trim();r[id]=nums.has(id)?v===""?null:Number(v):id==="lines"?v===""?null:v.split(/[,，]/).map(x=>x.trim()===""?null:Number(x.trim())):v}return r}
 function render(){if(!last)return;const status=$("filter").value;const container=$("issues");container.replaceChildren();for(const o of last.filter(x=>status==="all"||x.status===status)){const item=document.createElement("article");item.className="issue";const badge=document.createElement("span");badge.className="badge "+o.status;badge.textContent={error:"明確錯誤",unknown:"待確認",pass:"規則相符"}[o.status];const head=document.createElement("strong");head.textContent=" 第 "+o.page+" 頁 · "+o.id;const p=document.createElement("p");p.textContent=o.detail;const q=document.createElement("p");q.className="muted";q.textContent="建議："+o.suggestion;item.append(badge,head,p,q);container.append(item)}}
-function run(){const r=readForm();last=audit(r);const c={error:0,unknown:0,pass:0};for(const o of last)c[o.status]++;$("errors").textContent=c.error;$("unknowns").textContent=c.unknown;$("passes").textContent=c.pass;$("resultHint").textContent="8 項欄位規則檢查完成；不等於報告正式通過。";$("filter").value="all";render();report="# 星沐報告健檢 V0.1\n報告："+(r.title||"未命名")+"\n明確錯誤 "+c.error+"；待確認 "+c.unknown+"；規則相符 "+c.pass+"\n\n"+last.map(o=>"- 第 "+o.page+" 頁｜"+({error:"錯誤",unknown:"待確認",pass:"相符"}[o.status])+"｜"+o.id+"："+o.detail+"；建議："+o.suggestion).join("\n")+"\n\n限制：人工結構化欄位，未分析原始文件、版面、真實證據或全部邏輯。";$("preview").textContent=report;$("exportStatus").textContent="";$("results").scrollIntoView({behavior:"smooth",block:"start"})}
-$("flawed").onclick=()=>setForm(bad);$("clean").onclick=()=>setForm(base);$("run").onclick=run;$("filter").onchange=render;
+function run(){const r=readForm();last=audit(r);const c={error:0,unknown:0,pass:0};for(const o of last)c[o.status]++;$("errors").textContent=c.error;$("unknowns").textContent=c.unknown;$("passes").textContent=c.pass;$("resultHint").textContent="8 項欄位規則檢查完成；不等於報告正式通過。";$("filter").value="all";render();report="# 星沐報告健檢 V0.2\n報告："+(r.title||"未命名")+"\n明確錯誤 "+c.error+"；待確認 "+c.unknown+"；規則相符 "+c.pass+"\n\n"+last.map(o=>"- 第 "+o.page+" 頁｜"+({error:"錯誤",unknown:"待確認",pass:"相符"}[o.status])+"｜"+o.id+"："+o.detail+"；建議："+o.suggestion).join("\n")+"\n\n限制：人工結構化欄位，未分析原始文件、版面、真實證據或全部邏輯。";$("preview").textContent=report;$("exportStatus").textContent="";$("results").scrollIntoView({behavior:"smooth",block:"start"})}
+$("flawed").onclick=()=>
+const fileInput=$("fileInput"),dropZone=$("dropZone"),fileStatus=$("fileStatus"),clearFile=$("clearFile"),extractedBox=$("extractedBox"),extractedText=$("extractedText");
+let pdfJsPromise=null;
+function resetResults(message){last=null;report="";$("inputError").textContent="";$("resultHint").textContent=message;$("issues").replaceChildren();for(const id of ["errors","unknowns","passes"])$(id).textContent="0";$("preview").textContent="尚未健檢";$("exportStatus").textContent=""}
+function setField(id,value){if(value===null||value===undefined||value==="")return false;$(id).value=Array.isArray(value)?value.join(", "):value;return true}
+function numbersAfter(text,label){const out=[];const re=new RegExp(label+"[^0-9\\-]{0,16}(-?\\d[\\d,]*(?:\\.\\d+)?)","g");let m;while((m=re.exec(text)))out.push(Number(m[1].replace(/,/g,"")));return out}
+function firstNumber(text,labels){for(const label of labels){const values=numbersAfter(text,label);if(values.length)return values[0]}return null}
+function textAfter(text,labels){for(const label of labels){const m=text.match(new RegExp(label+"\\s*[:：]?\\s*([^\\n\\r]{1,100})"));if(m)return m[1].trim()}return ""}
+function fillFromText(text,fileName){
+ let filled=0;const add=(id,value)=>{if(setField(id,value))filled++};
+ add("title",textAfter(text,["報告名稱","報告標題","標題"])||fileName.replace(/\.[^.]+$/,""));
+ const students=numbersAfter(text,"學員");add("students",students[0]);add("otherStudents",students.length>1?students[students.length-1]:null);
+ add("staff",firstNumber(text,["工作人員","工作人員數"]));add("total",firstNumber(text,["總人數","全部人數"]));
+ add("days",firstNumber(text,["活動天數","天數"]));add("perDay",firstNumber(text,["每日餐次","每天餐次"]));add("meals",firstNumber(text,["餐飲人次","餐次總數","總餐次"]));
+ const lineMatch=text.match(/預算明細\s*[:：]?\s*([0-9][0-9,，\s]*)/);if(lineMatch)add("lines",lineMatch[1].split(/[,，\s]+/).filter(Boolean).map(Number));
+ add("budget",firstNumber(text,["宣告預算","預算總額","總預算","預算"]));
+ const dates=[...text.matchAll(/(20\d{2})[\/-](\d{1,2})[\/-](\d{1,2})/g)].map(m=>m[1]+"-"+m[2].padStart(2,"0")+"-"+m[3].padStart(2,"0"));add("start",dates[0]);add("end",dates[1]);
+ add("numerator",firstNumber(text,["滿意人數"]));add("denominator",firstNumber(text,["有效回覆","有效樣本"]));add("rate",firstNumber(text,["宣告滿意度","滿意度"]));
+ if(/僅學員|只含學員|餐飲.*學員/.test(text))add("scope","students");else if(/全部人員|含工作人員|學員與工作人員/.test(text))add("scope","all");
+ if(/已驗證|實測完成/.test(text))add("status","verified");else if(/計畫|預計|目標/.test(text))add("status","planned");
+ if(/外部事實/.test(text))add("claim","external_fact");
+ add("evidence",textAfter(text,["實測證據","證據"]));add("source",textAfter(text,["資料來源","來源"]));
+ return filled;
+}
+function fillFromJson(text,fileName){const data=JSON.parse(text);const obj=Array.isArray(data)?data[0]:data;if(!obj||typeof obj!=="object")throw new Error("JSON 內容不是物件");let filled=0;for(const id of ids)if(Object.prototype.hasOwnProperty.call(obj,id)&&setField(id,obj[id]))filled++;if(!obj.title&&setField("title",fileName.replace(/\.[^.]+$/,"")))filled++;return filled}
+async function inflateRaw(bytes){if(!("DecompressionStream" in window))throw new Error("此瀏覽器不支援 DOCX／PPTX 本機解壓縮");const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw"));return new Uint8Array(await new Response(stream).arrayBuffer())}
+function xmlToText(xml){const withBreaks=xml.replace(/<\/(?:w:p|a:p|w:tr)>/g,"\n").replace(/<w:tab[^>]*\/>/g,"\t");const area=document.createElement("textarea");area.innerHTML=withBreaks.replace(/<[^>]+>/g," ");return area.value.replace(/[ \t]+/g," ").replace(/\n\s*\n+/g,"\n").trim()}
+async function extractOffice(file,ext){
+ const buffer=await file.arrayBuffer(),view=new DataView(buffer),bytes=new Uint8Array(buffer);let eocd=-1;
+ for(let i=bytes.length-22;i>=Math.max(0,bytes.length-66000);i--){if(view.getUint32(i,true)===0x06054b50){eocd=i;break}}
+ if(eocd<0)throw new Error("找不到 Office 檔案目錄");
+ const count=view.getUint16(eocd+10,true);let offset=view.getUint32(eocd+16,true);const entries=[];
+ for(let i=0;i<count;i++){if(view.getUint32(offset,true)!==0x02014b50)break;const method=view.getUint16(offset+10,true),size=view.getUint32(offset+20,true),nameLen=view.getUint16(offset+28,true),extraLen=view.getUint16(offset+30,true),commentLen=view.getUint16(offset+32,true),local=view.getUint32(offset+42,true);const name=new TextDecoder().decode(bytes.slice(offset+46,offset+46+nameLen));entries.push({name,method,size,local});offset+=46+nameLen+extraLen+commentLen}
+ const wanted=entries.filter(e=>ext==="docx"?e.name==="word/document.xml":/^ppt\/slides\/slide\d+\.xml$/.test(e.name)).sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true}));
+ if(!wanted.length)throw new Error("檔案內找不到可讀取的內文");
+ const parts=[];
+ for(const entry of wanted){const nameLen=view.getUint16(entry.local+26,true),extraLen=view.getUint16(entry.local+28,true),start=entry.local+30+nameLen+extraLen;const compressed=bytes.slice(start,start+entry.size);const raw=entry.method===0?compressed:entry.method===8?await inflateRaw(compressed):null;if(!raw)throw new Error("不支援的 Office 壓縮方式");parts.push(xmlToText(new TextDecoder().decode(raw)))}
+ return parts.join("\n\n");
+}
+function loadPdfJs(){if(pdfJsPromise)return pdfJsPromise;pdfJsPromise=new Promise((resolve,reject)=>{const script=document.createElement("script");script.src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js";script.onload=()=>{window.pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js";resolve(window.pdfjsLib)};script.onerror=()=>reject(new Error("PDF 讀取元件載入失敗，請檢查網路後再試"));document.head.append(script)});return pdfJsPromise}
+async function extractPdf(file){const pdfjs=await loadPdfJs();const pdf=await pdfjs.getDocument({data:await file.arrayBuffer()}).promise;const pages=[];const total=Math.min(pdf.numPages,100);for(let i=1;i<=total;i++){fileStatus.textContent="正在本機讀取 PDF 第 "+i+"／"+total+" 頁";const page=await pdf.getPage(i),content=await page.getTextContent();pages.push(content.items.map(item=>item.str).join(" "))}if(pdf.numPages>100)pages.push("（僅讀取前 100 頁）");return pages.join("\n\n")}
+async function handleFile(file){
+ if(!file)return;
+ const ext=(file.name.split(".").pop()||"").toLowerCase();
+ if(!["txt","md","csv","json","docx","pptx","pdf"].includes(ext)){fileStatus.textContent="不支援此格式，請選擇 TXT、MD、CSV、JSON、DOCX、PPTX 或 PDF。";return}
+ if(file.size>20*1024*1024){fileStatus.textContent="檔案超過 20 MB，請先縮小或拆分。";return}
+ clearFile.hidden=false;extractedBox.hidden=true;fileStatus.textContent="正在本機讀取 "+file.name+"（"+Math.max(1,Math.round(file.size/1024))+" KB）";
+ try{
+  let text="",filled=0;
+  if(["txt","md","csv","json"].includes(ext))text=await file.text();
+  else if(ext==="pdf")text=await extractPdf(file);
+  else text=await extractOffice(file,ext);
+  text=text.slice(0,500000);
+  if(!text.trim())throw new Error("沒有擷取到文字，可能是掃描圖片或受保護檔案");
+  filled=ext==="json"?fillFromJson(text,file.name):fillFromText(text,file.name);
+  extractedText.textContent=text;extractedBox.hidden=false;
+  resetResults("檔案已讀取，請核對欄位後開始健檢。");
+  fileStatus.textContent="已讀取 "+file.name+"，自動填入 "+filled+" 個欄位。請逐項核對，未填欄位可手動補上。";
+ }catch(error){fileStatus.textContent="讀取失敗："+error.message+"。原有欄位未被清除，可改用 TXT 或手動填寫。"}
+}
+$("chooseFile").onclick=()=>fileInput.click();
+fileInput.onchange=()=>handleFile(fileInput.files[0]);
+clearFile.onclick=()=>{fileInput.value="";clearFile.hidden=true;extractedBox.hidden=true;extractedText.textContent="";fileStatus.textContent="尚未選擇檔案"};
+for(const eventName of ["dragenter","dragover"]){dropZone.addEventListener(eventName,event=>{event.preventDefault();dropZone.classList.add("drag")})}
+for(const eventName of ["dragleave","drop"]){dropZone.addEventListener(eventName,event=>{event.preventDefault();dropZone.classList.remove("drag")})}
+dropZone.addEventListener("drop",event=>handleFile(event.dataTransfer.files[0]));
+
+setForm(bad);$("clean").onclick=()=>setForm(base);$("run").onclick=run;$("filter").onchange=render;
 for(const id of ids)$(id).addEventListener("input",()=>{if(last){last=null;report="";$("resultHint").textContent="資料已修改，請重新健檢。";$("issues").replaceChildren();for(const x of ["errors","unknowns","passes"])$(x).textContent="0";$("preview").textContent="尚未健檢"}});
 $("copy").onclick=async()=>{if(!report){$("exportStatus").textContent="請先執行健檢。";return}try{await navigator.clipboard.writeText(report);$("exportStatus").textContent="已複製。"}catch(e){$("exportStatus").textContent="剪貼簿不可用，請展開報告手動複製。"}};
 $("download").onclick=()=>{if(!report){$("exportStatus").textContent="請先執行健檢。";return}const u=URL.createObjectURL(new Blob([report],{type:"text/plain;charset=utf-8"})),a=document.createElement("a");a.href=u;a.download="星沐報告健檢.txt";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);$("exportStatus").textContent="已提出下載，請確認檔案。"};
