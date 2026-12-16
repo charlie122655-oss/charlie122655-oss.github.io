@@ -391,6 +391,39 @@ html,body{max-width:100%;overflow-x:hidden!important}
 .app-on .app-dock{max-width:calc(100vw - 16px);box-sizing:border-box}
 @media(max-width:430px){.app-on header nav{gap:6px;padding-inline:9px}.app-on .brand{font-size:.82rem}.app-on .brand span{width:28px;height:28px;margin-right:5px}.app-on .app-context{font-size:.78rem;padding-left:7px;margin-left:0}.app-on .motion{font-size:.7rem;padding:.2rem .5rem}}
 
+
+/* V16: realistic planets, colorful icon medallions, living nebula background. */
+body::before{background:radial-gradient(ellipse at 82% 8%,rgba(124,77,255,.42),transparent 48%),radial-gradient(ellipse at 12% 72%,rgba(0,199,190,.30),transparent 46%),radial-gradient(ellipse at 55% 105%,rgba(255,166,66,.20),transparent 52%),linear-gradient(125deg,rgba(9,14,32,.25),rgba(16,11,40,.45));animation:nebula-drift 18s ease-in-out infinite alternate;opacity:.95}
+@keyframes nebula-drift{from{transform:translate3d(-2%,-1%,0) scale(1.02) rotate(-1deg)}to{transform:translate3d(2%,2%,0) scale(1.10) rotate(1deg)}}
+body::after{content:"";position:fixed;inset:-12%;z-index:-1;pointer-events:none;background-image:radial-gradient(circle,#fff 0 1px,transparent 1.6px),radial-gradient(circle,#aee9ff 0 1px,transparent 1.8px),radial-gradient(circle,#ffe3a9 0 1.2px,transparent 2px);background-size:120px 120px,190px 190px,270px 270px;background-position:0 0,45px 70px,110px 25px;opacity:.55;animation:star-drift 42s linear infinite}
+@keyframes star-drift{to{background-position:240px 120px,-145px 260px,380px -245px}}
+.app-on .hero .sky-map{background:radial-gradient(circle at 18% 22%,rgba(107,226,255,.28),transparent 34%),radial-gradient(circle at 82% 18%,rgba(186,164,255,.34),transparent 38%),radial-gradient(circle at 62% 88%,rgba(255,190,92,.24),transparent 40%),#0a1730 url("starfield.svg") center/cover no-repeat;box-shadow:inset 0 0 55px rgba(80,130,255,.22),0 14px 38px rgba(0,0,0,.28)!important}
+.app-on .sky-map .planet-link i{width:68px;height:68px;border:0;color:#fff;font-size:.92rem;letter-spacing:.04em;text-shadow:0 1px 5px rgba(0,0,0,.65),0 0 9px rgba(255,255,255,.35);box-shadow:inset -14px -10px 22px rgba(2,6,24,.58),inset 9px 8px 16px rgba(255,255,255,.34),0 10px 24px rgba(0,0,0,.42),0 0 28px color-mix(in srgb,var(--pale),transparent 42%)}
+.app-on .sky-map .p1 i{background:radial-gradient(circle at 28% 24%,rgba(255,255,255,.95) 0 5%,transparent 16%),radial-gradient(ellipse at 34% 38%,#7ee2a8 0 13%,transparent 24%),radial-gradient(ellipse at 66% 58%,#39c98d 0 11%,transparent 22%),radial-gradient(ellipse at 48% 76%,#b8f3c9 0 8%,transparent 17%),radial-gradient(circle at 32% 28%,#b9f4ff 0,#35b6ff 34%,#1267c9 68%,#071d55 100%)}
+.app-on .sky-map .p2 i{background:radial-gradient(circle at 28% 22%,rgba(255,255,255,.92) 0 5%,transparent 16%),radial-gradient(ellipse at 68% 62%,rgba(255,184,235,.75) 0 10%,transparent 20%),repeating-linear-gradient(176deg,#e5d4ff 0 7px,#a982ff 8px 15px,#6d45c9 16px 23px,#c9a7ff 24px 31px);background-blend-mode:screen,normal,normal}
+.app-on .sky-map .p2 i::after{content:"";position:absolute;left:-24%;right:-24%;top:39%;height:30%;border:4px solid rgba(255,226,170,.82);border-left-color:rgba(255,226,170,.28);border-right-color:rgba(255,226,170,.95);border-radius:50%;transform:rotate(-16deg);box-shadow:0 3px 10px rgba(0,0,0,.28);pointer-events:none}
+.app-on .sky-map .p3 i{background:radial-gradient(circle at 28% 23%,rgba(255,255,255,.96) 0 5%,transparent 16%),radial-gradient(circle at 36% 42%,rgba(146,79,12,.48) 0 7%,rgba(255,226,150,.55) 8% 11%,transparent 13%),radial-gradient(circle at 66% 64%,rgba(146,79,12,.42) 0 9%,rgba(255,226,150,.5) 10% 13%,transparent 15%),radial-gradient(circle at 58% 30%,rgba(255,244,190,.75) 0 6%,transparent 12%),radial-gradient(circle at 32% 28%,#fff3b0 0,#ffd06b 36%,#f39a2e 70%,#7c3f05 100%)}
+.app-on .sky-map .planet-link span{background:rgba(8,18,38,.82);color:#fff;border:1px solid color-mix(in srgb,var(--pale),transparent 35%);backdrop-filter:blur(5px);box-shadow:0 4px 14px rgba(0,0,0,.28)}
+.app-on .app-dock .ico,.app-on .tile-icon,.interest-icon{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -8px 14px rgba(0,0,0,.18),0 6px 16px rgba(0,0,0,.28)}
+.app-on .app-dock .ico::after,.app-on .tile-icon::after,.interest-icon::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.42),transparent 42%,rgba(255,255,255,.10) 68%,transparent);pointer-events:none}
+.app-on .app-dock a:nth-child(2) .ico{background:linear-gradient(145deg,#67d7ff,#2764d8)!important}
+.app-on .app-dock a:nth-child(3) .ico{background:linear-gradient(145deg,#ffb3d9,#8b5cf6)!important}
+.app-on .app-dock a:nth-child(4) .ico{background:linear-gradient(145deg,#ffd66e,#f08a24)!important}
+.app-on .app-dock a:nth-child(5) .ico{background:linear-gradient(145deg,#67f0c2,#079b78)!important}
+.app-on .app-dock a:nth-child(6) .ico{background:linear-gradient(145deg,#f9a8ff,#5b7cff)!important}
+.app-on .launch-tile:nth-child(1) .tile-icon{background:linear-gradient(145deg,#ffb3d9,#8b5cf6)!important}
+.app-on .launch-tile:nth-child(2) .tile-icon{background:linear-gradient(145deg,#ffd66e,#f08a24)!important}
+.app-on .launch-tile:nth-child(3) .tile-icon{background:linear-gradient(145deg,#67f0c2,#079b78)!important}
+.app-on .launch-tile:nth-child(4) .tile-icon{background:linear-gradient(145deg,#f9a8ff,#5b7cff)!important}
+.portrait article:nth-child(1) .interest-icon{background:linear-gradient(145deg,#ff9eb5,#e83e72)!important}
+.portrait article:nth-child(2) .interest-icon{background:linear-gradient(145deg,#c4b5fd,#6d45c9)!important}
+.portrait article:nth-child(3) .interest-icon{background:linear-gradient(145deg,#6ee7b7,#047857)!important}
+.portrait article:nth-child(4) .interest-icon{background:linear-gradient(145deg,#7dd3fc,#2563eb)!important}
+.portrait article:nth-child(5) .interest-icon{background:linear-gradient(145deg,#fcd34d,#d97706)!important}
+.portrait article:nth-child(6) .interest-icon{background:linear-gradient(145deg,#f0abfc,#7c3aed)!important}
+.color-pictogram{filter:drop-shadow(0 2px 3px rgba(0,0,0,.35)) saturate(1.18)}
+@media(max-width:760px){.app-on .hero .sky-map{min-height:154px;padding-top:34px}.app-on .sky-map .planet-link i{width:62px;height:62px}}
+@media(prefers-reduced-motion:reduce){body::before,body::after{animation:none!important}}
 </style>
 </head>
 <body>
