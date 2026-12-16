@@ -14,7 +14,7 @@ body{background:#07101d url("starfield.svg") center top / auto min(880px, 115vh)
 /* STARSCAPE / portfolio visual revision */
 :root{--cyan:#a4f8f9;--gold:#ffe1a6;--line:#395374;--panel:#111b37;--muted:#c1cde2}
 html{scroll-behavior:smooth}
-body{position:relative;isolation:isolate;background:#080e21 url("starfield.svg") center top / cover fixed}
+body{position:relative;isolation:isolate;overflow-x:clip;background:#080e21 url("starfield.svg") center top / cover fixed}
 body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 65% 20%,#7644b65b,transparent 48%),radial-gradient(ellipse at 15% 75%,#1c8d9b40,transparent 44%),linear-gradient(125deg,#090e2050,#100b2870);animation:nebula 22s ease-in-out infinite alternate}
 @keyframes nebula{to{opacity:.44;transform:scale(1.07)}} 
 .star-sparks{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
@@ -25,7 +25,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;ba
 header{position:sticky;top:0;z-index:4;background:#080f25eb;backdrop-filter:blur(14px);border-bottom-color:#91b8ee32}
 nav .links a{border-radius:8px;padding:.4rem .52rem}nav .links a:hover{background:#858bfc20;text-decoration:none;color:#fff}
 .hero{min-height:575px;grid-template-columns:1fr 1fr;gap:2rem}
-h1 em{background:linear-gradient(95deg,#b8ffff,#abbeff 50%,#edc1ff);color:#d7eaff;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h1 em{font-size:clamp(2.15rem,4.85vw,4rem);line-height:1.16;background:linear-gradient(95deg,#b8ffff,#abbeff 50%,#edc1ff);color:#d7eaff;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .eyebrow{color:#c4b5fe}.hero .intro{font-size:1.08rem;line-height:1.9}
 .btn{background:#263459;border-color:#7189ba70;border-radius:13px;transition:transform .18s,box-shadow .18s;gap:.35rem}.btn.primary{background:linear-gradient(105deg,#9aebee,#c7bdfd);border:0;color:#142038;box-shadow:0 5px 28px #9ad5ee40}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 25px #a7c6fa30}.btn:active{transform:translateY(1px)}
 .sky-map{position:relative;min-height:380px;display:grid;place-items:center;isolation:isolate;background:radial-gradient(ellipse at center,#334c9458,transparent 66%);border-radius:50%}
