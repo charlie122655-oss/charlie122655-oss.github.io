@@ -301,6 +301,11 @@ body::before{background:radial-gradient(ellipse at 90% 0%,#132c48 0,transparent 
 .app-on .launch-tile:hover,.app-on .card:hover,.app-on .portrait article:hover,.app-on .journey article:hover,.feature-card:hover{background:var(--topic);border-color:#dce9f5;filter:brightness(1.08)}
 .app-on .launch-tile small,.app-on .portrait article p,.app-on .journey article p,.app-on .card ul,.feature-caption span{color:#F3F6FB}.app-on .launch-tile strong,.app-on .portrait article h3,.app-on .journey article h3,.app-on .card h3,.feature-caption strong{color:#FFF}
 .app-on .region#about{background:#282439}.app-on .region#journey{background:#1D3145}.app-on .region#projects{background:#202F42}.app-on .region#lab{background:#183D36}.app-on .region#process{background:#302B43}.app-on .lab{background:#235347;border-color:#558978}.app-on .vision{background:#373456;border-color:#8A7BB5}
+
+/* V12: borderless color surfaces; retain keyboard focus and chart/illustration details. */
+.app-on header,.app-on .app-dock,.app-on .app-dock .dock-foot,.app-on .hero,.app-on .sky-map,.app-on .region,.app-on .launch-tile,.app-on .feature-card,.app-on .card,.app-on .portrait article,.app-on .journey article,.app-on .vision,.app-on .lab,.app-on .rows li,.app-on .flow li,.app-on .btn,.app-on .tag,.app-on .planet-link i,.app-on .planet-link span,.app-on .app-section-title,.app-on select,.app-on footer,.app-on .project-cover::after,.app-on .cover-text em,.app-on .cover-text small{border-color:transparent!important}
+.app-on .sky-map,.app-on .hero,.app-on .region,.app-on .launch-tile,.app-on .feature-card,.app-on .card,.app-on .portrait article,.app-on .journey article,.app-on .vision,.app-on .lab,.app-on .flow li{box-shadow:none!important}
+.app-on .app-dock a:focus-visible,.app-on .launch-tile:focus-visible,.app-on .feature-card:focus-visible,.app-on .btn:focus-visible,.app-on select:focus-visible{outline:3px solid #ffe098;outline-offset:3px}
 </style>
 </head>
 <body>
@@ -362,6 +367,7 @@ body::before{background:radial-gradient(ellipse at 90% 0%,#132c48 0,transparent 
 (()=>{const sections={home:['top','home-extra'],profile:['about','journey'],projects:['projects'],lab:['lab'],process:['process']};const labels={home:'星沐首頁',profile:'個人簡介',projects:'成果作品集',lab:'互動示範',process:'AI 協作'};const map={top:'home',main:'home',about:'profile',journey:'profile',projects:'projects',work001:'projects',work002:'projects',work003:'projects',workstock:'projects',workaudit:'projects',lab:'lab',process:'process'};const links=[...document.querySelectorAll('.app-dock a')];function show(){let id=location.hash.slice(1)||'top';let page=map[id]||'home';for(const [key,ids] of Object.entries(sections))for(const name of ids)document.getElementById(name).hidden=key!==page;links.forEach(a=>{if(a.dataset.page===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});document.getElementById('appContext').textContent=labels[page];document.title=labels[page]+'｜龍正・星沐';window.scrollTo(0,0);if(id==='journey'||id.startsWith('work'))requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start',behavior:'auto'}));}document.documentElement.classList.add('app-on');window.addEventListener('hashchange',show);document.addEventListener('click',e=>{let a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();show();}});show();})();
 </script>
 </body></html>
+
 
 
 
